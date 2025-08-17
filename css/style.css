@@ -1,0 +1,86 @@
+body {
+  background: url('../img/fondo.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+
+.whatsapp-float {
+  position: fixed;
+  width: 60px;
+  height: 60px;
+  bottom: 20px;
+  right: 20px;
+  z-index: 100;
+}
+.whatsapp-float img {
+  width: 100%;
+  height: auto;
+  border-radius: 50;
+}
+.historia-img {
+  opacity: 0.8;          /* Transparencia */
+  transition: 0.3s ease; /* Animación suave */
+}
+
+.historia-img:hover {
+  opacity: 1;            /* Cuando pasás el mouse, vuelve sólida */
+}
+
+
+h2,p {
+  color: black;                            /* Color negro */
+  font-weight: 600;                         /* Letra más gruesa (600 es semi-bold, 700 es bold) */
+  padding: 15px;
+  border-radius: 10px;
+      /* Pone todo el texto en negro */
+}
+.secc {
+                          
+  font-weight: 600;                         /* Letra más gruesa (600 es semi-bold, 700 es bold) */
+  background: rgba(177, 177, 177, 0.7);    /* Fondo semi-transparente */
+  padding: 15px;
+  border-radius: 10px;
+}
+
+
+/* Animación "pulse" para título */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+/* Animación "bounce" para contador */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+
+
+.animate-countdown {
+  font-size: 3rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 8px #000;
+  animation: bounce 1.5s infinite;
+  color:  #2cbef8; /* Cambia este valor por el color que quieras */
+}
+.animate-title {
+  font-size: 4rem;
+  font-weight: 800;
+  text-shadow: 3px 3px 10px #000;
+  animation: pulse 2s infinite;
+  color: #2cbef8; /* Ahora sí se aplicará */
+}
+footer  {
+  .text-center {
+    text-align: center;
+    color: white;
+  }
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+}
